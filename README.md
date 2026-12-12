@@ -11,6 +11,8 @@ From agriculture and public-service concepts to language tools, data dashboards,
 [![GitHub followers](https://img.shields.io/github/followers/abhinav2404-hub?style=for-the-badge&label=COMMUNITY&color=25c982&labelColor=14251d)](https://github.com/abhinav2404-hub?tab=followers)
 [![Explore projects](https://img.shields.io/badge/EXPLORE-PROJECTS-25c982?style=for-the-badge&labelColor=14251d&logo=github&logoColor=white)](https://github.com/abhinav2404-hub?tab=repositories)
 
+**[About](#-about-me) · [Projects](#-featured-projects) · [Learning](#-what-im-learning-from-building) · [Tools](#-tools-ive-used-in-projects)**
+
 </div>
 
 ---
@@ -45,60 +47,15 @@ The animated map shows which areas I have practiced through my projects. **It is
 
 ## 🚀 Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌾 <a href="https://github.com/abhinav2404-hub/SIH-2026">Mudra Check · SIH 2026</a></h3>
-      <p>Android hackathon prototype for reviewing packaged-goods labels from a camera image, gallery photo, or entered text. Uses AI-assisted checks to organize label details.</p>
-      <p><strong>Practiced:</strong> Kotlin · Jetpack Compose · Android · Gemini</p>
-      <p><em>Prototype: findings are informational, not official compliance decisions.</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌿 <a href="https://github.com/abhinav2404-hub/Soil-Mates">Soil Mates</a></h3>
-      <p>Agriculture marketplace concept with crop-care guidance, sample mandi trends, produce listings, vendor workflows, and order tracking.</p>
-      <p><strong>Practiced:</strong> React · TypeScript · Express · MongoDB · Capacitor</p>
-      <p><em>Market values and impact visuals are illustrative demo data, not live prices or measured outcomes.</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/abhinav2404-hub/JanSetu-MP-">JanSetu MP</a></h3>
-      <p>Governance-intelligence platform concept for exploring grievance patterns, district views, analytics, and preventive action workflows.</p>
-      <p><strong>Practiced:</strong> React · TypeScript · Node.js · D3 · Three.js</p>
-      <p><em>Not an official government service; the pilot scenario uses synthetic demo data.</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/abhinav2404-hub/Codealpha_tasks2_chatboot">CodeAlpha FAQ Bot</a></h3>
-      <p>AI-assisted FAQ experience for CodeAlpha interns, with account sign-in, guided questions, saved conversations, and chat insights.</p>
-      <p><strong>Practiced:</strong> React · TypeScript · Express · PostgreSQL · Firebase · Gemini</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗣️ <a href="https://github.com/abhinav2404-hub/Codealpha_tasks1-Language-translation-Tool">LinguaFlow Pro</a></h3>
-      <p>Voice-first translation and language-practice workspace with translation, pronunciation support, live speech tools, and saved phrases.</p>
-      <p><strong>Practiced:</strong> Web app development · Gemini · speech interfaces</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎹 <a href="https://github.com/abhinav2404-hub/Codealpha_tasks3">SonaFlair</a></h3>
-      <p>Local-first piano sketch studio for creating and exporting short pieces. A separate Python LSTM training pipeline is included but is not connected to the browser composer.</p>
-      <p><strong>Practiced:</strong> JavaScript · Web Audio · Python · music21 · PyTorch</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏏 <a href="https://github.com/abhinav2404-hub/rajasthan-royals-pressure-selector">Pressure Playbook</a></h3>
-      <p>Evidence-led cricket pressure-performance explorer with comparisons, filters, player profiles, and exportable shortlists.</p>
-      <p><strong>Practiced:</strong> Data analysis · dashboard design · API integration</p>
-      <p><em>Independent fan project; not affiliated with Rajasthan Royals.</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧪 What I’m exploring</h3>
-      <p>Building more reliable mobile experiences, clearer AI-assisted interfaces, accessible interactions, and data views that explain their sources and limits.</p>
-      <p><strong>Learning by:</strong> prototyping · testing flows · reviewing edge cases · iterating from feedback</p>
-    </td>
-  </tr>
-</table>
+A selection of projects where I’m learning by building:
+
+- 🌾 **[Mudra Check · SIH 2026](https://github.com/abhinav2404-hub/SIH-2026)** — Android prototype for reviewing packaged-goods labels with AI-assisted checks. *Kotlin · Jetpack Compose · Gemini. Informational prototype, not an official compliance decision.*
+- 🌿 **[Soil Mates](https://github.com/abhinav2404-hub/Soil-Mates)** — Agriculture marketplace concept with crop-care guidance, produce listings, and sample mandi trends. *React · TypeScript · Express · MongoDB · Capacitor. Market values are demo data.*
+- 🏛️ **[JanSetu MP](https://github.com/abhinav2404-hub/JanSetu-MP-)** — Governance-intelligence concept for exploring grievance patterns and district analytics. *React · TypeScript · Node.js · D3 · Three.js. Synthetic demo data; not an official government service.*
+- 💬 **[CodeAlpha FAQ Bot](https://github.com/abhinav2404-hub/Codealpha_tasks2_chatboot)** — FAQ assistant concept with sign-in, guided questions, saved conversations, and chat insights. *React · TypeScript · Express · PostgreSQL · Firebase · Gemini.*
+- 🗣️ **[LinguaFlow Pro](https://github.com/abhinav2404-hub/Codealpha_tasks1-Language-translation-Tool)** — Voice-first translation and language-practice workspace. *Gemini · speech interfaces · web development.*
+- 🎹 **[SonaFlair](https://github.com/abhinav2404-hub/Codealpha_tasks3)** — Browser-based piano sketch studio with a separate, unconnected Python LSTM experiment. *JavaScript · Web Audio · Python · music21 · PyTorch.*
+- 🏏 **[Pressure Playbook](https://github.com/abhinav2404-hub/rajasthan-royals-pressure-selector)** — Cricket pressure-performance explorer with comparisons, filters, and exportable shortlists. *Data analysis · dashboards · API integration. Independent fan project; not affiliated with Rajasthan Royals.*
 
 ## 🧠 What I’m learning from building
 
