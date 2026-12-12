@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" alt="Animated green aurora and sprout with the message: Build with curiosity. Learn by making useful things." width="100%" />
+# Abhinav Kumar Mishra
 
-# 👋 Hi, I'm Abhinav Kumar Mishra
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2600&pause=850&color=35D07F&center=true&vCenter=true&width=720&lines=Computer+Science+Student;Building+Android+and+Web+Projects;Exploring+AI%2C+Data+and+Creative+Tools;Learning+by+Building+and+Sharing)](https://github.com/abhinav2404-hub)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=35D07F&center=true&vCenter=true&width=720&lines=Computer+Science+Student;Building+Android+and+Web+Projects;Exploring+AI%2C+Data+and+Creative+Tools;Learning+by+Building+and+Sharing)](https://github.com/abhinav2404-hub)
+*Building useful software · learning one project at a time*
 
-**Computer science student · Android and full-stack developer in progress**
+I turn ideas into practical prototypes—from agriculture and public-service concepts to language tools, dashboards, and creative software.
 
-I turn ideas into practical prototypes—from agriculture and public-service concepts to language tools, dashboards, and creative software. I’m most interested in clear, useful experiences that work well for real people.
+
 
 [![GitHub followers](https://img.shields.io/github/followers/abhinav2404-hub?style=for-the-badge&color=35D07F&label=Followers)](https://github.com/abhinav2404-hub?tab=followers)
 [![Public repositories](https://img.shields.io/badge/Public%20projects-7-35D07F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinav2404-hub?tab=repositories)
@@ -19,6 +19,8 @@ I turn ideas into practical prototypes—from agriculture and public-service con
 ---
 
 ## 🌱 About me
+
+<p align="center"><img src="./assets/about-motion.svg" alt="Animated Build, Learn, Grow path" width="560" /></p>
 
 I’m a computer science student who learns by building. My projects let me explore the full journey from an idea and interface to data, APIs, and mobile experiences. I’m interested in making technology approachable, especially when a workflow or dataset feels complicated.
 
