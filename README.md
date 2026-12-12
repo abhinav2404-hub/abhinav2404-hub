@@ -103,15 +103,19 @@ flowchart LR
 
 ## 📊 GitHub overview
 
+A quick snapshot of public activity and the languages represented across my repositories.
+
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=abhinav2404-hub&show_icons=true&theme=dark&bg_color=0d1117&title_color=35D07F&icon_color=35D07F&text_color=c9d1d9&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=abhinav2404-hub&show_icons=true&hide_rank=true&hide=issues,contribs&theme=dark&bg_color=0d1117&title_color=35D07F&icon_color=35D07F&text_color=c9d1d9&hide_border=true" alt="GitHub activity card showing public stars, commits, and pull requests" width="495" />
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinav2404-hub&layout=compact&theme=dark&bg_color=0d1117&title_color=35D07F&text_color=c9d1d9&hide_border=true)
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinav2404-hub&layout=compact&langs_count=6&card_width=495&theme=dark&bg_color=0d1117&title_color=35D07F&text_color=c9d1d9&hide_border=true" alt="Most used programming languages across public repositories" width="495" />
 
 </div>
 
-<sub>GitHub language charts summarize repository contents; they are not a measure of skill or experience.</sub>
+<sub>These cards use public repository data. Language share reflects repository contents; it isn’t a measure of proficiency.</sub>
 
 ## 🤝 Connect
 
