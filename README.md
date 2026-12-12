@@ -2,17 +2,14 @@
 
 # Abhinav Kumar Mishra
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2600&pause=850&color=35D07F&center=true&vCenter=true&width=720&lines=Computer+Science+Student;Building+Android+and+Web+Projects;Exploring+AI%2C+Data+and+Creative+Tools;Learning+by+Building+and+Sharing)](https://github.com/abhinav2404-hub)
+<img src="./assets/intro-motion.svg" alt="Computer science student, mobile and full-stack builder" width="100%" />
 
-*Building useful software · learning one project at a time*
+**I build practical projects and learn by bringing ideas to life.**
 
-I turn ideas into practical prototypes—from agriculture and public-service concepts to language tools, dashboards, and creative software.
+From agriculture and public-service concepts to language tools, data dashboards, and creative software, I enjoy making technology easier to explore.
 
-
-
-[![GitHub followers](https://img.shields.io/github/followers/abhinav2404-hub?style=for-the-badge&color=35D07F&label=Followers)](https://github.com/abhinav2404-hub?tab=followers)
-[![Public repositories](https://img.shields.io/badge/Public%20projects-7-35D07F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinav2404-hub?tab=repositories)
-[![Profile views](https://komarev.com/ghpvc/?username=abhinav2404-hub&label=PROFILE+VIEWS&color=35D07F&style=for-the-badge)](https://github.com/abhinav2404-hub)
+[![GitHub followers](https://img.shields.io/github/followers/abhinav2404-hub?style=for-the-badge&label=COMMUNITY&color=25c982&labelColor=14251d)](https://github.com/abhinav2404-hub?tab=followers)
+[![Explore projects](https://img.shields.io/badge/EXPLORE-PROJECTS-25c982?style=for-the-badge&labelColor=14251d&logo=github&logoColor=white)](https://github.com/abhinav2404-hub?tab=repositories)
 
 </div>
 
