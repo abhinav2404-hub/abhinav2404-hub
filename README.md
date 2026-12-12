@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="./assets/profile-hero.svg" alt="Animated green aurora and sprout with the message: Build with curiosity. Learn by making useful things." width="100%" />
+
 # 👋 Hi, I'm Abhinav Kumar Mishra
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=35D07F&center=true&vCenter=true&width=720&lines=Computer+Science+Student;Building+Mobile+and+Full-Stack+Projects;Exploring+AI%2C+Data+and+Creative+Tools;Learning+by+Building+and+Sharing)](https://github.com/abhinav2404-hub)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=35D07F&center=true&vCenter=true&width=720&lines=Computer+Science+Student;Building+Android+and+Web+Projects;Exploring+AI%2C+Data+and+Creative+Tools;Learning+by+Building+and+Sharing)](https://github.com/abhinav2404-hub)
 
-**Computer science student · Mobile and full-stack builder · Learning in public**
+**Computer science student · Android and full-stack developer in progress**
 
-I build prototypes and apps around practical problems—from agricultural tools and governance dashboards to language, music, and data experiences.
+I turn ideas into practical prototypes—from agriculture and public-service concepts to language tools, dashboards, and creative software. I’m most interested in clear, useful experiences that work well for real people.
 
 [![GitHub followers](https://img.shields.io/github/followers/abhinav2404-hub?style=for-the-badge&color=35D07F&label=Followers)](https://github.com/abhinav2404-hub?tab=followers)
 [![Public repositories](https://img.shields.io/badge/Public%20projects-7-35D07F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinav2404-hub?tab=repositories)
@@ -18,15 +20,21 @@ I build prototypes and apps around practical problems—from agricultural tools 
 
 ## 🌱 About me
 
-I learn by taking an idea through its product flow, interface, data, and implementation. My public projects show work across Android, web apps, AI-assisted prototypes, dashboards, and creative software.
+I’m a computer science student who learns by building. My projects let me explore the full journey from an idea and interface to data, APIs, and mobile experiences. I’m interested in making technology approachable, especially when a workflow or dataset feels complicated.
 
-- 📱 **Mobile:** Android development with Kotlin and Jetpack Compose; web apps packaged with Capacitor.
-- 🧩 **Full stack:** React and TypeScript interfaces, Node.js APIs, authentication, and databases.
-- 🤖 **AI experiments:** Gemini-powered assistants, translation and voice workflows, and image-based product review.
-- 📊 **Data:** Interactive dashboards and charts that make comparisons easier to explore.
-- 🎹 **Creative computing:** Browser audio, procedural music, and a separate machine-learning training experiment.
+### What I build
 
-> These projects have different levels of completeness. Demo data, prototypes, and experiments are labeled in their repositories; they should not be mistaken for production services or verified real-world results.
+- 📱 **Mobile experiences:** Android prototypes with Kotlin and Jetpack Compose, plus web projects explored for mobile through Capacitor.
+- 🧩 **Full-stack products:** React and TypeScript interfaces connected to APIs, authentication, and databases.
+- 🤖 **AI-assisted tools:** Gemini experiments for translation, voice workflows, chat, and image-based review.
+- 📊 **Data experiences:** Dashboards and charts for exploring trends and comparisons, with clear labels for demo data.
+- 🎹 **Creative software:** Browser-based music tools and separate machine-learning experiments.
+
+### What I’m learning
+
+I’m practicing how to design complete user journeys, handle permissions and error states, make interfaces accessible, explain uncertainty in AI features, and present data without overstating what it proves. I’m still learning, and I use each project to improve the next one.
+
+> My repositories include prototypes and experiments at different stages. Check each project’s README for its setup, data sources, and current limitations.
 
 ## 🧭 Project learning map
 
