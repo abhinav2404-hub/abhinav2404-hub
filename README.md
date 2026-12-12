@@ -19,8 +19,6 @@ From agriculture and public-service concepts to language tools, data dashboards,
 
 ## 🌱 About me
 
-<p align="center"><img src="./assets/about-motion.svg" alt="Animated Build, Learn, Grow path" width="560" /></p>
-
 I’m a computer science student who learns by building. My projects let me explore the full journey from an idea and interface to data, APIs, and mobile experiences. I’m interested in making technology approachable, especially when a workflow or dataset feels complicated.
 
 ### What I build
