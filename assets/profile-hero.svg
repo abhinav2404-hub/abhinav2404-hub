@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Abhinav Kumar Mishra — building and learning</title>
+<desc id="desc">A dark green animated aurora surrounds a growing sprout, with the words Build, Learn, Grow.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071b16"/><stop offset="1" stop-color="#102b22"/></linearGradient>
+  <linearGradient id="aurora" x2="1" y2="1"><stop stop-color="#35d07f" stop-opacity=".55"/><stop offset=".5" stop-color="#35d0c8" stop-opacity=".25"/><stop offset="1" stop-color="#9ee86e" stop-opacity=".08"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#35d07f" stop-opacity=".28"/><stop offset="1" stop-color="#35d07f" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<style>
+  .wave{transform-box:fill-box;transform-origin:center;animation:drift 8s ease-in-out infinite alternate}
+  .wave2{animation-delay:-4s}
+  .leaf{transform-box:fill-box;transform-origin:bottom center;animation:sprout 2.4s cubic-bezier(.2,.8,.2,1) both}
+  .leaf2{animation-delay:.28s}
+  .dot{animation:pulse 3s ease-in-out infinite}
+  .d2{animation-delay:1s}.d3{animation-delay:2s}
+  @keyframes drift{to{transform:translate(28px,-12px) scale(1.08)}}
+  @keyframes sprout{from{transform:scale(.3);opacity:.2}to{transform:scale(1);opacity:1}}
+  @keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+<ellipse class="wave" cx="870" cy="80" rx="310" ry="95" fill="url(#aurora)" filter="url(#blur)"/>
+<ellipse class="wave wave2" cx="270" cy="285" rx="360" ry="75" fill="url(#aurora)" filter="url(#blur)"/>
+<circle cx="900" cy="170" r="130" fill="url(#glow)"/>
+<g fill="none" stroke="#7ce6a8" stroke-opacity=".24">
+  <path d="M0 250 C180 180 260 320 430 240 S730 170 900 230 1080 300 1200 190"/>
+  <path d="M0 270 C170 205 260 340 430 260 S730 190 900 250 1080 320 1200 210"/>
+</g>
+<g class="dot" fill="#9debb6"><circle cx="745" cy="94" r="4"/><circle cx="1080" cy="115" r="3"/></g>
+<g class="dot d2" fill="#60dca2"><circle cx="1015" cy="270" r="5"/></g>
+<g class="dot d3" fill="#b9f28a"><circle cx="665" cy="245" r="3"/></g>
+<g transform="translate(880 123)">
+  <path d="M0 112 C0 78 3 54 0 28" fill="none" stroke="#b5ed8d" stroke-width="8" stroke-linecap="round"/>
+  <path class="leaf" d="M0 69 C-46 67 -67 42 -57 14 C-25 16 -3 34 0 69Z" fill="#48d487"/>
+  <path class="leaf leaf2" d="M0 44 C4 9 29 -7 60 0 C59 29 37 46 0 50Z" fill="#9be66d"/>
+  <path d="M-39 24 Q-20 35 -4 59 M48 10 Q26 22 5 42" fill="none" stroke="#e4ffd7" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M-34 116h68" stroke="#b5ed8d" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+</g>
+<text x="72" y="125" fill="#eafff1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="46" font-weight="700">Build with curiosity.</text>
+<text x="74" y="174" fill="#b8d9c6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Learn by making useful things.</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="600" font-size="14" fill="#c9f3d7">
+  <rect x="74" y="220" width="90" height="34" rx="17" fill="#173c2c" stroke="#3f9d69"/><text x="119" y="242" text-anchor="middle">MOBILE</text>
+  <rect x="176" y="220" width="105" height="34" rx="17" fill="#173c2c" stroke="#3f9d69"/><text x="228" y="242" text-anchor="middle">FULL STACK</text>
+  <rect x="293" y="220" width="70" height="34" rx="17" fill="#173c2c" stroke="#3f9d69"/><text x="328" y="242" text-anchor="middle">AI + DATA</text>
+</g>
+</svg>
