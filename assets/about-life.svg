@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 334" role="img" aria-label="about">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 305" role="img" aria-label="about">
 <defs>
-<linearGradient id="aboutbg" x2="1" y2="1"><stop stop-color="#18090f"/><stop offset=".52" stop-color="#510d20"/><stop offset="1" stop-color="#200912"/></linearGradient>
-<linearGradient id="aboutgold" x2="1" y2="1"><stop stop-color="#a8783d"/><stop offset=".36" stop-color="#f7dda0"/><stop offset=".66" stop-color="#bd8747"/><stop offset="1" stop-color="#ffe3a3"/></linearGradient>
-<pattern id="aboutdots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e2b777" opacity=".16"/></pattern>
+<linearGradient id="aboutbg" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset=".55" stop-color="#172331"/><stop offset="1" stop-color="#080c14"/></linearGradient>
+<linearGradient id="aboutred" x2=".8" y2="1"><stop stop-color="#ffb0a4"/><stop offset=".19" stop-color="#ff493c"/><stop offset=".55" stop-color="#bc1227"/><stop offset="1" stop-color="#510e20"/></linearGradient>
+<linearGradient id="aboutmetal" x2="1" y2="1"><stop stop-color="#edf3f7"/><stop offset=".25" stop-color="#687989"/><stop offset=".55" stop-color="#222c39"/><stop offset="1" stop-color="#aab8c4"/></linearGradient>
+<linearGradient id="aboutglass" x2="1" y2="1"><stop stop-color="#bceeff"/><stop offset=".22" stop-color="#42657e"/><stop offset=".65" stop-color="#121d2a"/><stop offset="1" stop-color="#30465a"/></linearGradient>
+<pattern id="aboutgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8ca6ba" stroke-width=".6" opacity=".18"/></pattern>
+<pattern id="aboutcarbon" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="8" height="8" fill="#17212c"/><path d="M0 1H8M0 4H8" stroke="#536273" stroke-width="2" opacity=".45"/></pattern>
 <style>
-.drift{animation:drift 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-.shine{animation:shine 7s ease-in-out infinite}
-.pulse{animation:pulse 4s ease-in-out infinite}
-@keyframes drift{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-@keyframes shine{0%,100%{opacity:.22}50%{opacity:.8}}
-@keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+.spin{animation:spin 3s linear infinite;transform-box:fill-box;transform-origin:center}
+.dash{stroke-dasharray:15 12;animation:dash 2s linear infinite}
+.glow{animation:glow 2.8s ease-in-out infinite}
+.sweep{animation:sweep 4s ease-in-out infinite;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes dash{to{stroke-dashoffset:-54}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes sweep{0%,100%{transform:translateX(-8px);opacity:.25}50%{transform:translateX(8px);opacity:.75}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style></defs>
-<rect width="1000" height="334" rx="20" fill="url(#aboutbg)"/>
-<rect width="1000" height="334" rx="20" fill="url(#aboutdots)"/>
-<rect x="9" y="9" width="982" height="316" rx="14" fill="none" stroke="url(#aboutgold)" opacity=".7"/>
-<g transform="translate(30 30) scale(0.7 0.7)" fill="none" stroke="#d6ac6c" stroke-width="1.5" opacity=".85">
-<path d="M0 0 C24 0 31 24 55 22 C82 20 83 -4 65 -7 C49 -10 45 7 56 10 C63 12 67 5 62 1 M10 2 C23 10 20 30 37 35 C48 39 54 31 49 24 M23 8 Q36 1 43 7 Q33 9 28 17 M1 0 Q12 -12 24 -10 Q18 -2 8 2"/>
-<path d="M31 19 Q40 17 44 22 Q37 25 34 29 M53 20 Q69 27 78 19"/>
-</g><g transform="translate(970 30) scale(-0.7 0.7)" fill="none" stroke="#d6ac6c" stroke-width="1.5" opacity=".85">
-<path d="M0 0 C24 0 31 24 55 22 C82 20 83 -4 65 -7 C49 -10 45 7 56 10 C63 12 67 5 62 1 M10 2 C23 10 20 30 37 35 C48 39 54 31 49 24 M23 8 Q36 1 43 7 Q33 9 28 17 M1 0 Q12 -12 24 -10 Q18 -2 8 2"/>
-<path d="M31 19 Q40 17 44 22 Q37 25 34 29 M53 20 Q69 27 78 19"/>
-</g><text x="55" y="59" fill="#dfb77b" font-size="13" font-family="Consolas,monospace" letter-spacing="2">02  /  FIELD NOTES</text><text x="55" y="102" fill="#fff0d4" font-size="36" font-family="Georgia,serif">A practice in building</text><text x="55" y="138" fill="#f3dfc5" font-size="17" font-family="Georgia,serif">I turn ideas into prototypes and learn through the complete workflow.</text><rect x="55" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="70" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">01</text><text x="70" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">Mobile</text><text x="70" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">Kotlin · Compose</text><rect x="281" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="296" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">02</text><text x="296" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">Full-stack</text><text x="296" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">React · Node.js</text><rect x="507" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="522" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">03</text><text x="522" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">AI tools</text><text x="522" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">Gemini · voice</text><rect x="733" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="748" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">04</text><text x="748" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">Data</text><text x="748" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">D3 · dashboards</text><text x="55" y="307" fill="#dfb77b" font-size="13" font-family="Consolas,monospace" letter-spacing="2">LEARNING  /  Accessible interfaces · honest data · resilient flows</text></svg>
+<rect width="1000" height="305" rx="18" fill="url(#aboutbg)"/>
+<rect width="1000" height="305" rx="18" fill="url(#aboutgrid)"/>
+<rect x="7" y="7" width="986" height="291" rx="13" fill="none" stroke="#536575"/>
+<path d="M8 35V17Q8 8 18 8H110 M890 8H982Q992 8 992 18V35" fill="none" stroke="#ff493c" stroke-width="3"/>
+<text x="38" y="43" font-size="13" fill="#ff715c" font-family="Consolas,monospace" letter-spacing="1.5">01 / DRIVER PROFILE</text><text x="38" y="91" font-size="36" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900">How I build</text><rect x="38" y="116" width="218" height="116" rx="10" fill="#182633" stroke="#43586a"/><path d="M50 128H95" stroke="#ff493c" stroke-width="3"/><text x="51" y="153" font-size="13" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">01</text><text x="51" y="182" font-size="22" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900">Discover</text><text x="51" y="210" font-size="14" fill="#b9c9d6" font-family="Arial,sans-serif">Find a real user task</text><rect x="270" y="116" width="218" height="116" rx="10" fill="#182633" stroke="#43586a"/><path d="M282 128H327" stroke="#ff493c" stroke-width="3"/><text x="283" y="153" font-size="13" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">02</text><text x="283" y="182" font-size="22" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900">Prototype</text><text x="283" y="210" font-size="14" fill="#b9c9d6" font-family="Arial,sans-serif">Build the core workflow</text><rect x="502" y="116" width="218" height="116" rx="10" fill="#182633" stroke="#43586a"/><path d="M514 128H559" stroke="#ff493c" stroke-width="3"/><text x="515" y="153" font-size="13" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">03</text><text x="515" y="182" font-size="22" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900">Validate</text><text x="515" y="210" font-size="14" fill="#b9c9d6" font-family="Arial,sans-serif">Check data and limits</text><rect x="734" y="116" width="218" height="116" rx="10" fill="#182633" stroke="#43586a"/><path d="M746 128H791" stroke="#ff493c" stroke-width="3"/><text x="747" y="153" font-size="13" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">04</text><text x="747" y="182" font-size="22" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900">Refine</text><text x="747" y="210" font-size="14" fill="#b9c9d6" font-family="Arial,sans-serif">Improve and document</text><path class="dash" d="M40 255H957" stroke="#ff493c" stroke-width="2" fill="none"/><text x="40" y="282" font-size="14" fill="#b9c9d6" font-family="Consolas,monospace" letter-spacing="1.5">FOCUS / Accessible UI · resilient flows · clear data</text></svg>
