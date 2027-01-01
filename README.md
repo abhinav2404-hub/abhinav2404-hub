@@ -1,45 +1,42 @@
 <div align="center">
 
-![Crimson and gold monogram portrait of Abhinav Kumar Mishra](./assets/hero.svg?v=1)
+![Abhinav Kumar Mishra motorsport banner with a sport bike and sports car](./assets/hero.svg?v=2)
 
 **Computer science student · Mobile and full-stack builder**
 
-[About](#about) · [Projects](#projects) · [Tool stack](#tool-stack) · [Connect](#connect)
+[Profile](#driver-profile) · [Project garage](#project-garage) · [Tooling](#tooling) · [Connect](#connect)
 
 </div>
 
-## About
+## Driver profile
 
-![Capabilities and learning focus](./assets/about-life.svg?v=1)
+![Build workflow](./assets/about-life.svg?v=2)
 
-I learn by building practical projects across mobile, web, AI-assisted tools and data experiences. I’m developing my skills in accessible interfaces, permissions, error handling and clear communication of data limitations.
+I’m Abhinav Kumar Mishra. I learn by building practical Android and web projects across AI-assisted tools, analytics and creative software. I’m working on accessible interfaces, reliable workflows and clear communication of data limitations.
 
-## Projects
+## Project garage
 
-| Project | What I built | Tools |
+![Project garage status](./assets/id-dashboard.svg?v=2)
+
+| Project | Introduction | Tools |
 | --- | --- | --- |
-| [Mudra Check · SIH 2026](https://github.com/abhinav2404-hub/SIH-2026) | Android prototype for AI-assisted packaged-goods label review. Informational only. | Kotlin · Compose · Gemini |
-| [Soil Mates](https://github.com/abhinav2404-hub/Soil-Mates) | Agriculture marketplace concept with crop-care guidance and sample mandi trends. | React · TypeScript · Express · MongoDB · Capacitor |
-| [JanSetu MP](https://github.com/abhinav2404-hub/JanSetu-MP-) | Governance analytics concept for grievance patterns and districts. Synthetic data. | React · TypeScript · D3 · Three.js |
-| [CodeAlpha FAQ Bot](https://github.com/abhinav2404-hub/Codealpha_tasks2_chatboot) | Guided FAQ assistant with saved conversations and chat insights. | React · Express · PostgreSQL · Firebase · Gemini |
-| [LinguaFlow Pro](https://github.com/abhinav2404-hub/Codealpha_tasks1-Language-translation-Tool) | Voice-first translation and language practice workspace. | Gemini · Speech · Web |
+| [Mudra Check](https://github.com/abhinav2404-hub/SIH-2026) | Android prototype for AI-assisted packaged-goods label review. Findings are informational. | Kotlin · Compose · Gemini |
+| [Soil Mates](https://github.com/abhinav2404-hub/Soil-Mates) | Native Android agriculture app exploring crop guidance, marketplace and mandi intelligence. | Kotlin · Jetpack Compose |
+| [JanSetu MP](https://github.com/abhinav2404-hub/JanSetu-MP-) | Governance intelligence MVP for district grievance analytics using synthetic pilot data. | React · TypeScript · D3 · Three.js |
+| [Pressure Playbook](https://github.com/abhinav2404-hub/rajasthan-royals-pressure-selector) | T20 pressure-performance explorer with evidence, comparisons and CSV exports. Independent fan project. | Data analysis · Dashboards |
+| [LinguaFlow Pro](https://github.com/abhinav2404-hub/Codealpha_tasks1-Language-translation-Tool) | Voice-first translation, pronunciation and language practice workspace. | Gemini · Speech · Web |
+| [CodeAlpha FAQ Bot](https://github.com/abhinav2404-hub/Codealpha_tasks2_chatboot) | Internship FAQ assistant with guided answers, saved conversations and chat insights. | React · Express · PostgreSQL · Firebase · Gemini |
 | [SonaFlair](https://github.com/abhinav2404-hub/Codealpha_tasks3) | Browser piano sketch studio with a separate Python LSTM experiment. | JavaScript · Web Audio · Python · PyTorch |
-| [Pressure Playbook](https://github.com/abhinav2404-hub/rajasthan-royals-pressure-selector) | Cricket performance explorer with comparisons and exportable shortlists. Independent fan project. | Data analysis · Dashboards · APIs |
+| [QuizSphere](https://github.com/abhinav2404-hub/quick) | Audience engagement app for live polls, Q&A, quizzes and projector displays. | React · Vite · Express · Supabase |
 
-These include prototypes and experiments. Check each repository for setup and limitations. JanSetu MP is not an official government service. Soil Mates market values are demo data. SonaFlair’s model experiment is separate from the browser studio.
+These repositories include prototypes and experiments. Mudra Check is informational, JanSetu MP uses synthetic pilot data and is not an official government service, and SonaFlair’s LSTM is separate from its browser studio. See each repository for setup and limitations.
 
-## Tool stack
+## Tooling
 
-![Tools grouped by interfaces, services and intelligence](./assets/stack.svg?v=1)
-
-## Builder card
-
-![Builder card with monogram and focus areas](./assets/id-dashboard.svg?v=1)
+![Technology dashboard](./assets/stack.svg?v=2)
 
 ## Connect
 
-![GitHub connection card](./assets/connect.svg?v=1)
+![Sports car connection panel](./assets/connect.svg?v=2)
 
-[Explore my repositories](https://github.com/abhinav2404-hub?tab=repositories) · [GitHub profile](https://github.com/abhinav2404-hub)
-
-*Build thoughtfully · learn continuously · share what works*
+[GitHub profile](https://github.com/abhinav2404-hub) · [All repositories](https://github.com/abhinav2404-hub?tab=repositories)

@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 345" role="img" aria-label="stack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="stack">
 <defs>
-<linearGradient id="stackbg" x2="1" y2="1"><stop stop-color="#18090f"/><stop offset=".52" stop-color="#510d20"/><stop offset="1" stop-color="#200912"/></linearGradient>
-<linearGradient id="stackgold" x2="1" y2="1"><stop stop-color="#a8783d"/><stop offset=".36" stop-color="#f7dda0"/><stop offset=".66" stop-color="#bd8747"/><stop offset="1" stop-color="#ffe3a3"/></linearGradient>
-<pattern id="stackdots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e2b777" opacity=".16"/></pattern>
+<linearGradient id="stackbg" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset=".55" stop-color="#172331"/><stop offset="1" stop-color="#080c14"/></linearGradient>
+<linearGradient id="stackred" x2=".8" y2="1"><stop stop-color="#ffb0a4"/><stop offset=".19" stop-color="#ff493c"/><stop offset=".55" stop-color="#bc1227"/><stop offset="1" stop-color="#510e20"/></linearGradient>
+<linearGradient id="stackmetal" x2="1" y2="1"><stop stop-color="#edf3f7"/><stop offset=".25" stop-color="#687989"/><stop offset=".55" stop-color="#222c39"/><stop offset="1" stop-color="#aab8c4"/></linearGradient>
+<linearGradient id="stackglass" x2="1" y2="1"><stop stop-color="#bceeff"/><stop offset=".22" stop-color="#42657e"/><stop offset=".65" stop-color="#121d2a"/><stop offset="1" stop-color="#30465a"/></linearGradient>
+<pattern id="stackgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8ca6ba" stroke-width=".6" opacity=".18"/></pattern>
+<pattern id="stackcarbon" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="8" height="8" fill="#17212c"/><path d="M0 1H8M0 4H8" stroke="#536273" stroke-width="2" opacity=".45"/></pattern>
 <style>
-.drift{animation:drift 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-.shine{animation:shine 7s ease-in-out infinite}
-.pulse{animation:pulse 4s ease-in-out infinite}
-@keyframes drift{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-@keyframes shine{0%,100%{opacity:.22}50%{opacity:.8}}
-@keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+.spin{animation:spin 3s linear infinite;transform-box:fill-box;transform-origin:center}
+.dash{stroke-dasharray:15 12;animation:dash 2s linear infinite}
+.glow{animation:glow 2.8s ease-in-out infinite}
+.sweep{animation:sweep 4s ease-in-out infinite;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes dash{to{stroke-dashoffset:-54}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes sweep{0%,100%{transform:translateX(-8px);opacity:.25}50%{transform:translateX(8px);opacity:.75}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style></defs>
-<rect width="1000" height="345" rx="20" fill="url(#stackbg)"/>
-<rect width="1000" height="345" rx="20" fill="url(#stackdots)"/>
-<rect x="9" y="9" width="982" height="327" rx="14" fill="none" stroke="url(#stackgold)" opacity=".7"/>
-<g transform="translate(30 30) scale(0.7 0.7)" fill="none" stroke="#d6ac6c" stroke-width="1.5" opacity=".85">
-<path d="M0 0 C24 0 31 24 55 22 C82 20 83 -4 65 -7 C49 -10 45 7 56 10 C63 12 67 5 62 1 M10 2 C23 10 20 30 37 35 C48 39 54 31 49 24 M23 8 Q36 1 43 7 Q33 9 28 17 M1 0 Q12 -12 24 -10 Q18 -2 8 2"/>
-<path d="M31 19 Q40 17 44 22 Q37 25 34 29 M53 20 Q69 27 78 19"/>
-</g><g transform="translate(970 30) scale(-0.7 0.7)" fill="none" stroke="#d6ac6c" stroke-width="1.5" opacity=".85">
-<path d="M0 0 C24 0 31 24 55 22 C82 20 83 -4 65 -7 C49 -10 45 7 56 10 C63 12 67 5 62 1 M10 2 C23 10 20 30 37 35 C48 39 54 31 49 24 M23 8 Q36 1 43 7 Q33 9 28 17 M1 0 Q12 -12 24 -10 Q18 -2 8 2"/>
-<path d="M31 19 Q40 17 44 22 Q37 25 34 29 M53 20 Q69 27 78 19"/>
-</g><text x="55" y="59" fill="#dfb77b" font-size="13" font-family="Consolas,monospace" letter-spacing="2">03  /  TOOL COLLECTION</text><text x="55" y="105" fill="#fff0d4" font-size="36" font-family="Georgia,serif">The working stack</text><g class="drift"><ellipse cx="220" cy="222" rx="142" ry="34" transform="rotate(-30 220 222)" fill="none" stroke="#d4a668" opacity=".65"/><ellipse cx="220" cy="222" rx="142" ry="46" transform="rotate(30 220 222)" fill="none" stroke="#d4a668" opacity=".65"/><ellipse cx="220" cy="222" rx="142" ry="58" transform="rotate(90 220 222)" fill="none" stroke="#d4a668" opacity=".65"/><circle cx="220" cy="222" r="33" fill="#400d1b" stroke="url(#stackgold)"/><text x="220" y="230" fill="url(#stackgold)" font-size="18" font-family="Georgia,serif" text-anchor="middle">AKM</text></g><rect x="393" y="123" width="552" height="58" rx="12" fill="#310c19" stroke="#996a43"/><text x="408" y="145" fill="#dfb77b" font-size="11" font-family="Consolas,monospace" letter-spacing="2">01</text><text x="448" y="146" fill="#fff0d4" font-size="19" font-family="Georgia,serif">Interfaces</text><text x="448" y="167" fill="#e5c9a5" font-size="15" font-family="Georgia,serif">React · TypeScript · Compose · Capacitor</text><rect x="393" y="189" width="552" height="58" rx="12" fill="#310c19" stroke="#996a43"/><text x="408" y="211" fill="#dfb77b" font-size="11" font-family="Consolas,monospace" letter-spacing="2">02</text><text x="448" y="212" fill="#fff0d4" font-size="19" font-family="Georgia,serif">Services</text><text x="448" y="233" fill="#e5c9a5" font-size="15" font-family="Georgia,serif">Node.js · Express · PostgreSQL · MongoDB</text><rect x="393" y="255" width="552" height="58" rx="12" fill="#310c19" stroke="#996a43"/><text x="408" y="277" fill="#dfb77b" font-size="11" font-family="Consolas,monospace" letter-spacing="2">03</text><text x="448" y="278" fill="#fff0d4" font-size="19" font-family="Georgia,serif">Intelligence</text><text x="448" y="299" fill="#e5c9a5" font-size="15" font-family="Georgia,serif">Gemini · Python · PyTorch · D3.js</text></svg>
+<rect width="1000" height="320" rx="18" fill="url(#stackbg)"/>
+<rect width="1000" height="320" rx="18" fill="url(#stackgrid)"/>
+<rect x="7" y="7" width="986" height="306" rx="13" fill="none" stroke="#536575"/>
+<path d="M8 35V17Q8 8 18 8H110 M890 8H982Q992 8 992 18V35" fill="none" stroke="#ff493c" stroke-width="3"/>
+<text x="38" y="43" font-size="13" fill="#ff715c" font-family="Consolas,monospace" letter-spacing="1.5">02 / TECH TELEMETRY</text><text x="38" y="88" font-size="34" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900">Tooling dashboard</text><g transform="translate(165 201)"><circle r="76" fill="#111a25" stroke="#46596a" stroke-width="8"/><circle r="76" fill="none" stroke="#ff493c" stroke-width="8" stroke-dasharray="265 478" transform="rotate(135)"/><path class="dash" d="M-53 53 A75 75 0 0 1 60 -45" stroke="#f5b04a" stroke-width="2" fill="none"/><text x="0" y="0" font-size="20" fill="#f4f6fa" font-family="Arial Black,Arial,sans-serif" font-weight="900" text-anchor="middle">STACK</text><text x="0" y="24" font-size="11" fill="#a9bfce" font-family="Consolas,monospace" letter-spacing="1.5" text-anchor="middle">TOOLS</text></g><rect x="286" y="105" width="666" height="42" rx="7" fill="#182633" stroke="#43586a"/><text x="302" y="131" font-size="12" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">MOBILE</text><text x="455" y="132" font-size="17" fill="#e5edf3" font-family="Arial,sans-serif">Kotlin · Jetpack Compose · Android</text><rect x="286" y="153" width="666" height="42" rx="7" fill="#182633" stroke="#43586a"/><text x="302" y="179" font-size="12" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">WEB</text><text x="455" y="180" font-size="17" fill="#e5edf3" font-family="Arial,sans-serif">React · TypeScript · JavaScript</text><rect x="286" y="201" width="666" height="42" rx="7" fill="#182633" stroke="#43586a"/><text x="302" y="227" font-size="12" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">BACKEND</text><text x="455" y="228" font-size="17" fill="#e5edf3" font-family="Arial,sans-serif">Node.js · Express · PostgreSQL · MongoDB</text><rect x="286" y="249" width="666" height="42" rx="7" fill="#182633" stroke="#43586a"/><text x="302" y="275" font-size="12" fill="#ff806c" font-family="Consolas,monospace" letter-spacing="1.5">AI / DATA</text><text x="455" y="276" font-size="17" fill="#e5edf3" font-family="Arial,sans-serif">Gemini · Python · PyTorch · D3 · Three.js</text></svg>
