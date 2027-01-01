@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 334" role="img" aria-label="about">
+<defs>
+<linearGradient id="aboutbg" x2="1" y2="1"><stop stop-color="#18090f"/><stop offset=".52" stop-color="#510d20"/><stop offset="1" stop-color="#200912"/></linearGradient>
+<linearGradient id="aboutgold" x2="1" y2="1"><stop stop-color="#a8783d"/><stop offset=".36" stop-color="#f7dda0"/><stop offset=".66" stop-color="#bd8747"/><stop offset="1" stop-color="#ffe3a3"/></linearGradient>
+<pattern id="aboutdots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e2b777" opacity=".16"/></pattern>
+<style>
+.drift{animation:drift 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.shine{animation:shine 7s ease-in-out infinite}
+.pulse{animation:pulse 4s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes shine{0%,100%{opacity:.22}50%{opacity:.8}}
+@keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1000" height="334" rx="20" fill="url(#aboutbg)"/>
+<rect width="1000" height="334" rx="20" fill="url(#aboutdots)"/>
+<rect x="9" y="9" width="982" height="316" rx="14" fill="none" stroke="url(#aboutgold)" opacity=".7"/>
+<g transform="translate(30 30) scale(0.7 0.7)" fill="none" stroke="#d6ac6c" stroke-width="1.5" opacity=".85">
+<path d="M0 0 C24 0 31 24 55 22 C82 20 83 -4 65 -7 C49 -10 45 7 56 10 C63 12 67 5 62 1 M10 2 C23 10 20 30 37 35 C48 39 54 31 49 24 M23 8 Q36 1 43 7 Q33 9 28 17 M1 0 Q12 -12 24 -10 Q18 -2 8 2"/>
+<path d="M31 19 Q40 17 44 22 Q37 25 34 29 M53 20 Q69 27 78 19"/>
+</g><g transform="translate(970 30) scale(-0.7 0.7)" fill="none" stroke="#d6ac6c" stroke-width="1.5" opacity=".85">
+<path d="M0 0 C24 0 31 24 55 22 C82 20 83 -4 65 -7 C49 -10 45 7 56 10 C63 12 67 5 62 1 M10 2 C23 10 20 30 37 35 C48 39 54 31 49 24 M23 8 Q36 1 43 7 Q33 9 28 17 M1 0 Q12 -12 24 -10 Q18 -2 8 2"/>
+<path d="M31 19 Q40 17 44 22 Q37 25 34 29 M53 20 Q69 27 78 19"/>
+</g><text x="55" y="59" fill="#dfb77b" font-size="13" font-family="Consolas,monospace" letter-spacing="2">02  /  FIELD NOTES</text><text x="55" y="102" fill="#fff0d4" font-size="36" font-family="Georgia,serif">A practice in building</text><text x="55" y="138" fill="#f3dfc5" font-size="17" font-family="Georgia,serif">I turn ideas into prototypes and learn through the complete workflow.</text><rect x="55" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="70" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">01</text><text x="70" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">Mobile</text><text x="70" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">Kotlin · Compose</text><rect x="281" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="296" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">02</text><text x="296" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">Full-stack</text><text x="296" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">React · Node.js</text><rect x="507" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="522" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">03</text><text x="522" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">AI tools</text><text x="522" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">Gemini · voice</text><rect x="733" y="165" width="210" height="105" rx="12" fill="#310c19" stroke="#aa7847"/><text x="748" y="190" fill="#dcb77a" font-size="12" font-family="Consolas,monospace" letter-spacing="2">04</text><text x="748" y="223" fill="#fff0d4" font-size="25" font-family="Georgia,serif">Data</text><text x="748" y="248" fill="#e5c9a5" font-size="14" font-family="Georgia,serif">D3 · dashboards</text><text x="55" y="307" fill="#dfb77b" font-size="13" font-family="Consolas,monospace" letter-spacing="2">LEARNING  /  Accessible interfaces · honest data · resilient flows</text></svg>
